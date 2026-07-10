@@ -1,0 +1,1 @@
+This tool was copied from: https://github.com/Ashung/svg2vectordrawable and repackaged.
