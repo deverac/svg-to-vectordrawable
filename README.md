@@ -19,7 +19,10 @@ provide a way to automate the task.
 
 
 # Usage
-    ./src/s2v.sh --help
+
+    $ git clone https://github.com/deverac/svg-to-vectordrawable
+    $ cd ./svg-to-vectordrawable
+    $ ./src/s2v.sh --help
     Convert an SVG file to Android's VectorDrawable format using three different
     tools. Use the '--#' param to pass arbitrary parameters to a specific tool.
 
